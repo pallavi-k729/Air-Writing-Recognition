@@ -5,6 +5,7 @@ This repository presents a **Real-Time Air Writing Recognition System** based on
 The system enables users to **write words and draw doodles in the air using hand gestures**, captured via a webcam & no physical tools required.
 
 
+
 It recognizes:
 - **49 predefined words**
 - **Multiple doodles (gesture-based drawings)**
