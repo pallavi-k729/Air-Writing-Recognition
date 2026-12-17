@@ -5,6 +5,7 @@ from tensorflow.keras.layers import *
 from tensorflow.keras.models import Model
 from tensorflow.keras.preprocessing.image import ImageDataGenerator
 from tensorflow.keras.callbacks import ReduceLROnPlateau
+
 IMG_HEIGHT = 64
 IMG_WIDTH = 64
 BATCH_SIZE = 32
