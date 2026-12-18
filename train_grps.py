@@ -15,6 +15,7 @@ BASE_SAVE = "../fine_models"
 LABEL_PATH = "../label_maps"
 groups = sorted(os.listdir(BASE_DATASET))
 
+
 class AttentionLayer(Layer):
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
